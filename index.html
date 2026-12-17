@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UX portfolio of Larissa Starikova — Senior UX Manager and Principal Designer. 20+ years across AI, enterprise, finance, healthcare, and media.">
+    <title>Larissa Starikova | UX Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Page-specific styles for About hero - only text styling, no background overrides */
+        /* Background properties (color and texture) come from global css/style.css */
+        .about-hero {
+            color: #ffffff;
+            padding: 3.2rem 1.25rem;
+            text-align: center;
+        }
+        
+        .about-hero__inner {
+            max-width: var(--max-w);
+            margin: 0 auto;
+        }
+        
+        .about-hero__copy {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        
+        .about-hero__header {
+            font-size: clamp(1.4rem, 2.5vw, 1.75rem);
+            font-weight: 700;
+            color: #ffffff;
+            margin: 0 0 1rem;
+            letter-spacing: -0.01em;
+            line-height: 1.3;
+        }
+        
+        .about-hero__lead {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #D9E8E9;
+            margin: 0 0 1rem;
+        }
+        
+        .about-hero__email {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #D9E8E9;
+            margin: 0;
+        }
+        
+        .about-hero__links {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #D9E8E9;
+            margin: 0.5rem 0 0;
+        }
+        
+        .about-hero__links a {
+            color: #D9E8E9;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        
+        .about-hero__links a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+        
+        .about-hero__email a {
+            color: #D9E8E9;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        
+        .about-hero__email a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+        
+        /* Reduce padding on about sections by 20% only */
+        .about-section {
+            padding: 3.2rem 1.25rem;
+        }
+        
+        .about-section__head {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav" aria-label="Primary">
+        <div class="main-nav__inner">
+            <div style="display:flex; align-items:center; gap:.25rem;">
+                <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="18" x2="20" y2="18"></line>
+                    </svg>
+                </button>
+                <a href="index.html" class="main-nav__brand" style="text-decoration:none; color:inherit;">
+                    Larissa Starikova
+                    <span class="main-nav__brand-divider" style="color: rgb(255, 255, 255); opacity: 0.8">| UX Portfolio</span>
+                </a>
+            </div>
+
+            <ul class="main-nav__links" role="menubar">
+                <li role="none"><a href="index.html" role="menuitem" class="main-nav__link is-active" aria-current="page">About</a></li>
+                <li role="none"><a href="design-ai.html" role="menuitem" class="main-nav__link">Design With AI</a></li>
+                <li role="none"><a href="selected-work/" role="menuitem" class="main-nav__link">Selected Work</a></li>
+                <li role="none"><a href="use-cases/" role="menuitem" class="main-nav__link">Use Cases &amp; Process</a></li>
+            </ul>
+
+            <div class="main-nav__social" aria-label="External profiles">
+                <a class="social-link" href="https://www.linkedin.com/in/larissastarikova/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <img src="images/shared/linkedin-logo.svg" alt="LinkedIn" class="social-icon">
+                </a>
+                <a class="social-link" href="https://www.behance.net/deeporange" target="_blank" rel="noopener noreferrer" aria-label="Behance">
+                    <img src="images/shared/behance-good.png" alt="Behance" class="social-icon">
+                </a>
+                <a class="social-link" href="https://vimeo.com/deeporange/videos" target="_blank" rel="noopener noreferrer" aria-label="Vimeo">
+                    <img src="images/shared/vimeo-logo.svg" alt="Vimeo" class="social-icon">
+                </a>
+                <a class="social-link" href="mailto:larissastar@outlook.com" aria-label="Email">
+                    <img src="images/shared/email-icon.svg" alt="Email" class="social-icon">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu">
+        <div class="mobile-menu__head">
+            <div class="mobile-menu__brand">
+                <div class="mobile-menu__brand-name">Larissa Starikova</div>
+                <div class="mobile-menu__brand-sub">UX Portfolio</div>
+            </div>
+            <button id="mobile-menu-close" class="mobile-menu__close" aria-label="Close menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <ul class="mobile-menu__list">
+            <li><a href="index.html" class="mobile-menu__link is-active" aria-current="page">About</a></li>
+            <li><a href="design-ai.html" class="mobile-menu__link">Design With AI</a></li>
+            <li><a href="selected-work/" class="mobile-menu__link">Selected Work</a></li>
+            <li><a href="use-cases/" class="mobile-menu__link">Use Cases &amp; Process</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content - About Page -->
+    <main id="main">
+
+        <!-- About Hero - background color and texture come from global CSS -->
+        <section class="about-hero">
+            <div class="about-hero__inner">
+                <div class="about-hero__copy">
+                    <h1 class="about-hero__header">About</h1>
+                    <p class="about-hero__lead">I'm an award-winning UX lead with 20+ years of experience across a wide range of industries, with a recent focus on integrating AI into modern design workflows. This portfolio was built using a combination of AI tools for coding and content.</p>
+                    <p class="about-hero__links">You can also explore my earlier work on <a href="https://www.behance.net/deeporange" target="_blank" rel="noopener noreferrer">Behance</a> and review my <a href="https://www.linkedin.com/in/larissastarikova/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>, recommendations and connect with me.</p>
+                    <p class="about-hero__email">Email: <a href="mailto:larissastar@outlook.com">larissastar@outlook.com</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Senior Principal Designer (now first, textures come from global CSS) -->
+        <section class="about-section about-section--principal" aria-labelledby="principal-title">
+            <div class="about-section__inner">
+                <header class="about-section__head">
+                    <h2 class="about-section__title" id="principal-title">Senior Principal Designer</h2>
+                </header>
+
+                <div class="about-cards about-cards--5">
+                    <!-- Card 1: AI for UX -->
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--mint" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3"></path><path d="M12 19v3"></path><path d="M2 12h3"></path><path d="M19 12h3"></path><circle cx="12" cy="12" r="5"></circle></svg>
+                        </div>
+                        <h3 class="about-card__title">AI for UX</h3>
+                        <p class="about-card__text">Prompt engineering, vibe coding, and AI workflow integration using major AI tools. Drove AI adoption across UX and Product teams.</p>
+                    </article>
+
+                    <!-- Card 2: End-to-End UX Process -->
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--mint" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"></path><path d="M3 12l9 4 9-4"></path><path d="M3 17l9 4 9-4"></path></svg>
+                        </div>
+                        <h3 class="about-card__title">End-to-End UX Process</h3>
+                        <p class="about-card__text">Discovery, research, flows, interviews and surveys, prototyping, design systems and templates, handoff and QA. AI integration into UX processes.</p>
+                    </article>
+
+                    <!-- Card 3: Diverse Industries (added Healthcare) -->
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--peach" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18"></path><path d="M12 3a14 14 0 0 0 0 18"></path></svg>
+                        </div>
+                        <h3 class="about-card__title">Diverse Industries</h3>
+                        <p class="about-card__text">Including AI, Cloud, Supply Chain Management, Finance, Healthcare, SaaS, Media &amp; Government.</p>
+                    </article>
+
+                    <!-- Card 4: Education -->
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--blue" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5-9 5-9-5z"></path><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"></path></svg>
+                        </div>
+                        <h3 class="about-card__title">Parsons School of Design</h3>
+                        <p class="about-card__text">Premier class education from a world-class institution.</p>
+                    </article>
+
+                    <!-- Card 5: Awards -->
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--cream" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"></circle><path d="M9 14l-2 7 5-3 5 3-2-7"></path></svg>
+                        </div>
+                        <h3 class="about-card__title">Multiple Awards</h3>
+                        <p class="about-card__text">3 Emmy Awards, 1 PROMAX Gold, 7 Telly Awards.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Design Leader (now second, textures come from global CSS) -->
+        <section class="about-section about-section--leader" aria-labelledby="leader-title">
+            <div class="about-section__inner">
+                <header class="about-section__head">
+                    <h2 class="about-section__title" id="leader-title">Design Leader</h2>
+                </header>
+
+                <div class="about-cards about-cards--5">
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--mint" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6"></path><path d="M5 9l7 7 7-7"></path><path d="M5 21h14"></path></svg>
+                        </div>
+                        <h3 class="about-card__title">7 Years Leadership</h3>
+                        <p class="about-card__text">Leading design teams with strategic vision and operational excellence.</p>
+                    </article>
+
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--peach" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.2"></circle><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"></path><path d="M15 20c0-2.3 1.5-4 3-4s3 1.7 3 4"></path></svg>
+                        </div>
+                        <h3 class="about-card__title">Led Multiple Teams</h3>
+                        <p class="about-card__text">Across Oracle Cloud Infrastructure including Central UX, AI &amp; Big Data products, and Design System Operations &mdash; one of five UX managers in a 50+ designer org, later sole lead through restructuring.</p>
+                    </article>
+
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--cream" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-7 8-7s8 3 8 7"></path></svg>
+                        </div>
+                        <h3 class="about-card__title">Managed 7&ndash;10 Designers</h3>
+                        <p class="about-card__text">Mentoring and developing senior, mid-level, and junior designers.</p>
+                    </article>
+
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--blue" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="7" rx="1.5"></rect><rect x="14" y="4" width="7" height="7" rx="1.5"></rect><rect x="3" y="13" width="7" height="7" rx="1.5"></rect><rect x="14" y="13" width="7" height="7" rx="1.5"></rect></svg>
+                        </div>
+                        <h3 class="about-card__title">UX Strategy for 200+ Products</h3>
+                        <p class="about-card__text">Owned UX delivery across Oracle Cloud services, mobile apps, and non-OCI products. Migration to templated frameworks cut delivery time <strong>30%</strong> and lifted satisfaction <strong>35%</strong>.</p>
+                    </article>
+
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--mint" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3"></path><path d="M12 19v3"></path><path d="M2 12h3"></path><path d="M19 12h3"></path><circle cx="12" cy="12" r="5"></circle></svg>
+                        </div>
+                        <h3 class="about-card__title">AI Integration</h3>
+                        <p class="about-card__text">Founded an AI exploration program for designers and Product Management. Integrating AI tools into workflows since 2025.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" aria-labelledby="footer-title">
+        <div class="site-footer__band">
+            <h2 id="footer-title" class="site-footer__title">Let's work together</h2>
+            <p class="site-footer__text">Check out my older <a class="footer-style-link" href="https://www.behance.net/deeporange" target="_blank" rel="noopener noreferrer">Behance Portfolio</a>, <a class="footer-style-link" href="https://www.linkedin.com/in/larissastarikova/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a> and motion graphics on <a class="footer-style-link" href="https://vimeo.com/deeporange/videos" target="_blank" rel="noopener noreferrer">Vimeo</a>.<br>Resume is available upon request.<br>Looking forward to connecting!</p>
+
+            <div class="site-footer__social" aria-label="Get in touch">
+                <a class="social-link" href="https://www.linkedin.com/in/larissastarikova/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <img src="images/shared/linkedin-logo.svg" alt="LinkedIn" class="social-icon">
+                </a>
+                <a class="social-link" href="https://www.behance.net/deeporange" target="_blank" rel="noopener noreferrer" aria-label="Behance">
+                    <img src="images/shared/behance-good.png" alt="Behance" class="social-icon">
+                </a>
+                <a class="social-link" href="https://vimeo.com/deeporange/videos" target="_blank" rel="noopener noreferrer" aria-label="Vimeo">
+                    <img src="images/shared/vimeo-logo.svg" alt="Vimeo" class="social-icon">
+                </a>
+                <a class="social-link" href="mailto:larissastar@outlook.com" aria-label="Email">
+                    <img src="images/shared/email-icon.svg" alt="Email" class="social-icon">
+                </a>
+            </div>
+        </div>
+        <div class="site-footer__meta">
+            <p class="site-footer__disclaimer">All work presented here was created for my employers and is protected by copyright. It is shared here for viewing purposes only.</p>
+            <p class="site-footer__copyright">&copy; 2026 Larissa Starikova · UX Lead &amp; AI Strategist / Senior Principal Designer</p>
+        </div>
+    </footer>
+
+    <!-- Shared Main Script -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>
