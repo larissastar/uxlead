@@ -86,6 +86,15 @@
             text-align: center;
             margin-bottom: 2rem;
         }
+
+        /* Smaller, bold heading for the Senior Principal Designer section,
+           using the same color as the Design Leader heading */
+        .about-section--principal .about-section__title {
+            font-size: clamp(1rem, 1.8vw, 1.25rem);
+            font-weight: 700;
+            color: inherit;
+            letter-spacing: 0.01em;
+        }
     </style>
 </head>
 <body>
@@ -170,7 +179,63 @@
             </div>
         </section>
 
-        <!-- Section: Senior Principal Designer (now first, textures come from global CSS) -->
+        <!-- Section: Design Leader (now first, textures come from global CSS) -->
+        <section class="about-section about-section--leader" aria-labelledby="leader-title">
+            <div class="about-section__inner">
+                <header class="about-section__head">
+                    <h2 class="about-section__title" id="leader-title">Design Leader</h2>
+                </header>
+
+                <div class="about-cards about-cards--5">
+                    <!-- Card 1: AI UX Strategy -->
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--mint" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3"></path><path d="M12 19v3"></path><path d="M2 12h3"></path><path d="M19 12h3"></path><circle cx="12" cy="12" r="5"></circle></svg>
+                        </div>
+                        <h3 class="about-card__title">AI UX Strategy</h3>
+                        <p class="about-card__text">Founded an AI exploration program and drove AI adoption across UX and Product teams to streamline processes and shorten delivery times.</p>
+                    </article>
+
+                    <!-- Card 2: Combined leadership card -->
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--mint" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6"></path><path d="M5 9l7 7 7-7"></path><path d="M5 21h14"></path></svg>
+                        </div>
+                        <h3 class="about-card__title">7 Years Leadership, managing 7-10 designers</h3>
+                        <p class="about-card__text">Leading design teams with strategic vision and operational excellence. Mentoring and developing senior, mid-level, and junior designers.</p>
+                    </article>
+
+                    <!-- Card 3: Led Multiple Teams -->
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--peach" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.2"></circle><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"></path><path d="M15 20c0-2.3 1.5-4 3-4s3 1.7 3 4"></path></svg>
+                        </div>
+                        <h3 class="about-card__title">Led Multiple Teams</h3>
+                        <p class="about-card__text">Across Oracle Cloud Infrastructure including Central UX, AI &amp; Big Data products, and Design System Operations &mdash; one of five UX managers in a 50+ designer org, later sole lead through restructuring.</p>
+                    </article>
+
+                    <!-- Card 4: Diverse Projects (moved here from Designer section) -->
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--cream" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="7" rx="1.5"></rect><rect x="14" y="4" width="7" height="7" rx="1.5"></rect><rect x="3" y="13" width="7" height="7" rx="1.5"></rect><rect x="14" y="13" width="7" height="7" rx="1.5"></rect></svg>
+                        </div>
+                        <h3 class="about-card__title">Diverse Projects</h3>
+                        <p class="about-card__text">Led UX strategy and delivery across a range of projects, from internal and customer-facing portals and services (mobile and web-based) to design systems, templates, and large-scale conversions.</p>
+                    </article>
+
+                    <!-- Card 5: UX Delivery for 200+ Products -->
+                    <article class="about-card">
+                        <div class="about-card__icon about-card__icon--blue" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="7" rx="1.5"></rect><rect x="14" y="4" width="7" height="7" rx="1.5"></rect><rect x="3" y="13" width="7" height="7" rx="1.5"></rect><rect x="14" y="13" width="7" height="7" rx="1.5"></rect></svg>
+                        </div>
+                        <h3 class="about-card__title">UX Delivery for 200+ Products</h3>
+                        <p class="about-card__text">Owned UX delivery across Oracle Cloud services, mobile apps, and non-OCI products. Migration to templated frameworks cut delivery time <strong>30%</strong> and lifted satisfaction <strong>35%</strong>.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Senior Principal Designer (now second, textures come from global CSS) -->
         <section class="about-section about-section--principal" aria-labelledby="principal-title">
             <div class="about-section__inner">
                 <header class="about-section__head">
@@ -184,7 +249,7 @@
                             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3"></path><path d="M12 19v3"></path><path d="M2 12h3"></path><path d="M19 12h3"></path><circle cx="12" cy="12" r="5"></circle></svg>
                         </div>
                         <h3 class="about-card__title">AI for UX</h3>
-                        <p class="about-card__text">Prompt engineering, vibe coding, and AI workflow integration using major AI tools. Drove AI adoption across UX and Product teams.</p>
+                        <p class="about-card__text">Leveraging AI across UX processes through prompt engineering, vibe coding, and AI workflow integration using major AI tools.</p>
                     </article>
 
                     <!-- Card 2: End-to-End UX Process -->
@@ -196,7 +261,7 @@
                         <p class="about-card__text">Discovery, research, flows, interviews and surveys, prototyping, design systems and templates, handoff and QA. AI integration into UX processes.</p>
                     </article>
 
-                    <!-- Card 3: Diverse Industries (added Healthcare) -->
+                    <!-- Card 3: Diverse Industries -->
                     <article class="about-card">
                         <div class="about-card__icon about-card__icon--peach" aria-hidden="true">
                             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18"></path><path d="M12 3a14 14 0 0 0 0 18"></path></svg>
@@ -221,57 +286,6 @@
                         </div>
                         <h3 class="about-card__title">Multiple Awards</h3>
                         <p class="about-card__text">3 Emmy Awards, 1 PROMAX Gold, 7 Telly Awards.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section: Design Leader (now second, textures come from global CSS) -->
-        <section class="about-section about-section--leader" aria-labelledby="leader-title">
-            <div class="about-section__inner">
-                <header class="about-section__head">
-                    <h2 class="about-section__title" id="leader-title">Design Leader</h2>
-                </header>
-
-                <div class="about-cards about-cards--5">
-                    <article class="about-card">
-                        <div class="about-card__icon about-card__icon--mint" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6"></path><path d="M5 9l7 7 7-7"></path><path d="M5 21h14"></path></svg>
-                        </div>
-                        <h3 class="about-card__title">7 Years Leadership</h3>
-                        <p class="about-card__text">Leading design teams with strategic vision and operational excellence.</p>
-                    </article>
-
-                    <article class="about-card">
-                        <div class="about-card__icon about-card__icon--peach" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.2"></circle><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"></path><path d="M15 20c0-2.3 1.5-4 3-4s3 1.7 3 4"></path></svg>
-                        </div>
-                        <h3 class="about-card__title">Led Multiple Teams</h3>
-                        <p class="about-card__text">Across Oracle Cloud Infrastructure including Central UX, AI &amp; Big Data products, and Design System Operations &mdash; one of five UX managers in a 50+ designer org, later sole lead through restructuring.</p>
-                    </article>
-
-                    <article class="about-card">
-                        <div class="about-card__icon about-card__icon--cream" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-7 8-7s8 3 8 7"></path></svg>
-                        </div>
-                        <h3 class="about-card__title">Managed 7&ndash;10 Designers</h3>
-                        <p class="about-card__text">Mentoring and developing senior, mid-level, and junior designers.</p>
-                    </article>
-
-                    <article class="about-card">
-                        <div class="about-card__icon about-card__icon--blue" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="7" rx="1.5"></rect><rect x="14" y="4" width="7" height="7" rx="1.5"></rect><rect x="3" y="13" width="7" height="7" rx="1.5"></rect><rect x="14" y="13" width="7" height="7" rx="1.5"></rect></svg>
-                        </div>
-                        <h3 class="about-card__title">UX Strategy for 200+ Products</h3>
-                        <p class="about-card__text">Owned UX delivery across Oracle Cloud services, mobile apps, and non-OCI products. Migration to templated frameworks cut delivery time <strong>30%</strong> and lifted satisfaction <strong>35%</strong>.</p>
-                    </article>
-
-                    <article class="about-card">
-                        <div class="about-card__icon about-card__icon--mint" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3"></path><path d="M12 19v3"></path><path d="M2 12h3"></path><path d="M19 12h3"></path><circle cx="12" cy="12" r="5"></circle></svg>
-                        </div>
-                        <h3 class="about-card__title">AI Integration</h3>
-                        <p class="about-card__text">Founded an AI exploration program for designers and Product Management. Integrating AI tools into workflows since 2025.</p>
                     </article>
                 </div>
             </div>
